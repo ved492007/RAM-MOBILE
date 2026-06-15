@@ -1,0 +1,41 @@
+body
+{
+		background-color:#AEF583;
+}
+table
+{
+		background-color:#93fbc3;
+		color:rgb(39, 2, 2);
+		border-color:white;
+		border-style:double;
+		border-radius:20px;
+		box-shadow:2px 3px 2px 3px black;
+}
+td
+{
+		padding-left:10px;
+}
+
+tr
+{
+		height:30px;
+}
+a
+{
+	color:#000066;
+ 	text-decoration:none;
+	font-size:22px;
+}
+a:hover
+{	
+	background-color:#000066;
+	color:#FFFFFF;
+	font-size:26px;
+	text-decoration:none;
+}
+.myheading
+{
+		color:yellow;
+		font:bold;
+		font-size:36px;
+}
